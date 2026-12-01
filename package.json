@@ -6,9 +6,11 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "backend": "internship-backend serve notes --port 4000"
   },
   "dependencies": {
+    "@sidekick-software/internship-backend": "file:package/backend.tgz",
     "next": "16.4.6",
     "react": "19.3.0",
     "react-dom": "19.3.0"
