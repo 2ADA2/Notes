@@ -1,26 +1,79 @@
 @import "tailwindcss";
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
+@import './normalize.css';
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-family-primary);
+  color: var(--color-primary);
+  background-color: var(--bg-secondary);
+  margin: 0;
+}
+
+.layout-main {
+  height: calc(100dvh - 24px - 56px);
+}
+
+:root {
+  --font-family-primary:
+    var(--font-poppins), system-ui, -apple-system, sans-serif;
+  --font-family-secondary:
+    var(--font-poppins), system-ui, -apple-system, sans-serif;
+
+  --color-primary-static: #ffffff;
+  --color-primary: #1b2037;
+  --color-inverse: #ffffff;
+  --color-muted: #667085;
+  --placeholder-color: #8791b7;
+
+  --bg-primary: #eeeeee;
+  --bg-secondary: #fafafa;
+  --bg-border: #e0e2e7;
+  --input-bg: #fafafa;
+  --toggle-bg: #f0f1f3;
+  --toggle-bg-active: #151a2d;
+
+  --color-accent: #ff8811;
+  --color-accent-active: #e87c0f;
+  --color-accent-disabled: #ff9d3c;
+
+  --color-brand: #7a44ff;
+  --color-brand-hover: #6236cc;
+  --color-brand-soft: #f2edff;
+
+  --color-success: #4fd484;
+  --color-success-hover: #08b94e;
+  --color-warning: #ffc14a;
+  --color-danger: #ff554a;
+  --color-danger-hover: #e54f44;
+
+  --button-hover: #08b94e;
+  --button-pressed: #6236cc;
+  --button-pressed-border: #f2edff;
+  --button-disabled: #bcc3e3;
+  --button-disabled-border: #9da6cb;
+
+  --hover-primary: #dcdcdc;
+  --chart-primary: #a6a6a6;
+  --border-primary: #c9c9c9;
+  --border-primary-active: #7c7c7c;
+
+  --transition-primary: 200ms;
+}
+
+[data-theme="dark"] {
+  --color-primary: #ffffff;
+  --color-inverse: #1b2037;
+  --color-muted: #8791b7;
+
+  --bg-primary: #0e1223;
+  --bg-secondary: #1b2037;
+  --bg-border: #384162;
+  --input-bg: #151a2d;
+  --toggle-bg: #151a2d;
+
+  --color-brand-soft: #301c66;
+
+  --hover-primary: #151a2c;
+  --chart-primary: #2f3757;
+  --border-primary: #384162;
+  --input-border-active: #7a44ff;
 }

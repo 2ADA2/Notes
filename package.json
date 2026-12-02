@@ -6,14 +6,19 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "backend": "internship-backend serve notes --port 4000"
   },
   "dependencies": {
+    "@sidekick-software/internship-backend": "file:package/backend.tgz",
+    "@tailwindcss/postcss": "^4.3.5",
     "next": "16.4.6",
+    "postcss": "^8.5.34",
     "react": "19.3.0",
     "react-dom": "19.3.0"
   },
   "devDependencies": {
+    "@svgr/webpack": "^8.1.0",
     "@tailwindcss/turbopack": "4.3.3",
     "@types/node": "^20",
     "@types/react": "^19",
