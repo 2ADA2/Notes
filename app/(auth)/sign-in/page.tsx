@@ -16,11 +16,13 @@ const SignInPage: NextPage<Props> = ({}) => {
           Enter your email and password to sign up for this app
         </span>
       </div>
+      
       <SignInForm />
+
       <span className="text-center">
-        Already have an account?{" "}
+        Forgot to create an account?{" "}
         <Link href={ROUTES.signup} className="underline">
-          Sign in
+          Sign up
         </Link>
       </span>
     </div>

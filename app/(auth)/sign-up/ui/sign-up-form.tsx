@@ -7,7 +7,7 @@ import Input from "@/app/components/ui/input";
 
 const SignUpForm = () => {
   return (
-    <form className="flex flex-col gap-[16px] w-full p-[18px] max-w-[375px]">
+    <form className="flex flex-col gap-[16px] w-full p-[0_18px] max-w-[375px]">
       <div className="flex flex-col gap-[24px]">
         <Input
           type="email"
@@ -24,7 +24,7 @@ const SignUpForm = () => {
           icon={<KeyboardIcon />}
         />
       </div>
-      <Button>Sign In</Button>
+      <Button>Sign Up</Button>
     </form>
   );
 };
