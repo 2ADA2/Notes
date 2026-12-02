@@ -8,7 +8,7 @@ const Layout: NextPage<Props> = ({ children }: React.PropsWithChildren) => {
   return (
     <>
       <MainHeader />
-      <main>{children}</main>
+      <main className="layout-main">{children}</main>
       <Footer />
     </>
   );

@@ -8,6 +8,10 @@ body {
   margin: 0;
 }
 
+.layout-main {
+  height: calc(100dvh - 24px - 56px);
+}
+
 :root {
   --font-family-primary:
     var(--font-poppins), system-ui, -apple-system, sans-serif;
