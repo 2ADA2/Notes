@@ -10,7 +10,7 @@ body {
 
 :root {
   --font-family-primary:
-    var(--font-inter), system-ui, -apple-system, sans-serif;
+    var(--font-poppins), system-ui, -apple-system, sans-serif;
   --font-family-secondary:
     var(--font-poppins), system-ui, -apple-system, sans-serif;
 
