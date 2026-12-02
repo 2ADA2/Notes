@@ -1,11 +1,12 @@
 import SidekickLogo from "./sidekick-logo.svg";
-import styles from "./auth-header.module.css";
+import styles from "./header.module.css";
 
 const AuthHeader = () => {
   return (
-    <header className={styles.authHeader}>
-      header
-      <SidekickLogo/>
+    <header className={`${styles.header}`}>
+      <div className='text-[10px] flex gap-1 items-center'>
+        <SidekickLogo /> sidekick
+      </div>
     </header>
   );
 };
