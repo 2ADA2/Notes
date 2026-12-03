@@ -6,6 +6,7 @@ body {
   color: var(--color-primary);
   background-color: var(--bg-secondary);
   margin: 0;
+  font-size: 14px;
 }
 
 .layout-main {
@@ -16,7 +17,7 @@ body {
   --font-family-primary:
     var(--font-poppins), system-ui, -apple-system, sans-serif;
   --font-family-secondary:
-    var(--font-poppins), system-ui, -apple-system, sans-serif;
+    var(--font-inter), system-ui, -apple-system, sans-serif;
 
   --color-primary-static: #ffffff;
   --color-primary: #1b2037;

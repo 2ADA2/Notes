@@ -1,3 +1,4 @@
+'use client'
 import MenuBurgerIcon from "./menu-burger.svg";
 
 const NavigationButton = () => {
