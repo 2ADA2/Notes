@@ -1,0 +1,4 @@
+.emptyAvatar {
+  background-color: var(--color-muted);
+  border-radius: 50%;
+}

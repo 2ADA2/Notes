@@ -1,0 +1,15 @@
+.footer {
+  height: 56px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
+  color: var(--color-accent);
+  background-color: var(--bg-primary);
+}
+
+@media (min-width: 768px) {
+  .footer {
+    height: 68px;
+  }
+}

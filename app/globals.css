@@ -12,6 +12,11 @@ body {
 .layout-main {
   height: calc(100dvh - 24px - 56px);
 }
+@media(min-width: 768px) {
+  .layout-main {
+    height: calc(100dvh - 48px - 68px);
+  }
+}
 
 :root {
   --font-family-primary:
