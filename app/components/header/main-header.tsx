@@ -1,6 +1,6 @@
 import SidekickLogo from "./sidekick-logo.svg";
 import styles from "./header.module.css";
-import NavigationButton from "./ui/auth-navigation";
+import NavigationButton from "./ui/navigation/auth-navigation";
 
 const MainHeader = () => {
   return (
