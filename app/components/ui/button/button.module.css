@@ -1,0 +1,12 @@
+.button {
+  height: 44px;
+  width: 100%;
+  color: var(--color-primary-static);
+  background-color: var(--color-accent);
+  border-radius: 8px;
+  cursor: pointer;
+
+  &:hover{
+    background-color: var(--color-accent-active);
+  }
+}

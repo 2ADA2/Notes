@@ -16,14 +16,18 @@ const SignInPage: NextPage<Props> = ({}) => {
           Enter your email and password to sign in into this app
         </span>
       </div>
+
       <SignUpForm />
+
       <span className="max-w-[327px] text-center text-[12px] leading-[18px] text-(--color-muted) font-(family-name:--font-family-secondary)">
-        By clicking continue, you agree to our <span className="text-(--color-primary)">Terms of Service</span> and <span className="text-(--color-primary)">Privacy Policy</span>
+        By clicking continue, you agree to our{" "}
+        <span className="text-(--color-primary)">Terms of Service</span> and{" "}
+        <span className="text-(--color-primary)">Privacy Policy</span>
       </span>
       <span className="text-center">
-        Forgot to create an account?{" "}
+        Already have an account?{" "}
         <Link href={ROUTES.signin} className="underline">
-          Sign up
+          Sign in
         </Link>
       </span>
     </div>
